@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="560" viewBox="0 0 540 560" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Decision core</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#E30613" stroke-width="1.6"/></marker><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#111111" stroke-width="1.6"/></marker></defs>
+<rect width="540" height="560" fill="#FFFFFF"/>
+<text x="40" y="32" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6B6B6B">Input</text>
+<rect x="40" y="42" width="220" height="56" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+<text x="54" y="68" font-size="15" font-weight="700" fill="#111111">Events</text>
+<text x="54" y="88" font-size="12" fill="#6B6B6B">Messages, connection events</text>
+<rect x="280" y="42" width="220" height="56" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+<text x="294" y="68" font-size="15" font-weight="700" fill="#111111">Current time</text>
+<text x="294" y="88" font-size="12" fill="#6B6B6B">Passed in. No clock reads</text>
+<line x1="150" y1="98" x2="150" y2="138" stroke="#111111" stroke-width="1.6" marker-end="url(#ak)"/>
+<line x1="390" y1="98" x2="390" y2="138" stroke="#111111" stroke-width="1.6" marker-end="url(#ak)"/>
+<rect x="40" y="142" width="460" height="290" fill="#111111" stroke="#111111" stroke-width="0.75"/>
+<text x="54" y="170" font-size="15" font-weight="700" fill="#FFFFFF">TrueP2PCore</text>
+<line x1="54" y1="186" x2="486" y2="186" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="204" font-size="13" font-weight="700" fill="#FFFFFF">Time sync</text>
+<text x="200" y="204" font-size="12" fill="#CFCFCF">Shortest round trip wins</text>
+<line x1="54" y1="218" x2="486" y2="218" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="236" font-size="13" font-weight="700" fill="#FFFFFF">Member list</text>
+<text x="200" y="236" font-size="12" fill="#CFCFCF">ID, seat, version, Representative</text>
+<line x1="54" y1="250" x2="486" y2="250" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="268" font-size="13" font-weight="700" fill="#FFFFFF">Majority</text>
+<text x="200" y="268" font-size="12" fill="#CFCFCF">Staying side and leaving side</text>
+<line x1="54" y1="282" x2="486" y2="282" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="300" font-size="13" font-weight="700" fill="#FFFFFF">Violation</text>
+<text x="200" y="300" font-size="12" fill="#CFCFCF">Count, Inquiry, vote</text>
+<line x1="54" y1="314" x2="486" y2="314" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="332" font-size="13" font-weight="700" fill="#FFFFFF">Value check</text>
+<text x="200" y="332" font-size="12" fill="#CFCFCF">Find the one odd value</text>
+<line x1="54" y1="346" x2="486" y2="346" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="364" font-size="13" font-weight="700" fill="#FFFFFF">Latency stats</text>
+<text x="200" y="364" font-size="12" fill="#CFCFCF">Median, 95th percentile, max</text>
+<line x1="54" y1="378" x2="486" y2="378" stroke="#555555" stroke-width="0.75"/>
+<text x="54" y="396" font-size="13" font-weight="700" fill="#FFFFFF">Session state</text>
+<text x="200" y="396" font-size="12" fill="#CFCFCF">Decides which calls are allowed</text>
+<line x1="150" y1="432" x2="150" y2="472" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="390" y1="432" x2="390" y2="472" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="470" font-size="11" font-weight="700" letter-spacing="1.5" fill="#E30613">Output</text>
+<rect x="40" y="478" width="220" height="56" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="54" y="504" font-size="15" font-weight="700" fill="#111111">Messages out</text>
+<text x="54" y="524" font-size="12" fill="#6B6B6B">Returned, never sent directly</text>
+<rect x="280" y="478" width="220" height="56" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="294" y="504" font-size="15" font-weight="700" fill="#111111">Decisions</text>
+<text x="294" y="524" font-size="12" fill="#6B6B6B">Representative, Kick, state</text>
+</svg>

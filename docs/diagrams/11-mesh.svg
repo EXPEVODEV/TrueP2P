@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="462" viewBox="0 0 540 462" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Mesh connections</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#E30613" stroke-width="1.6"/></marker><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#111111" stroke-width="1.6"/></marker></defs>
+<rect width="540" height="462" fill="#FFFFFF"/>
+<rect x="60" y="24" width="120" height="250" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+<text x="74" y="50" font-size="14" font-weight="700" fill="#111111">Peer A</text>
+<rect x="72" y="66" width="96" height="58" fill="#111111" stroke="#111111" stroke-width="0.75"/>
+<text x="82" y="90" font-size="13" font-weight="700" fill="#FFFFFF">Listen</text>
+<text x="82" y="110" font-size="11" fill="#CFCFCF">Serves A</text>
+<rect x="72" y="140" width="96" height="52" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="82" y="162" font-size="12" font-weight="700" fill="#111111">Conn. to B</text>
+<text x="82" y="180" font-size="11" fill="#6B6B6B">Receives B</text>
+<rect x="72" y="202" width="96" height="52" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="82" y="224" font-size="12" font-weight="700" fill="#111111">Conn. to C</text>
+<text x="82" y="242" font-size="11" fill="#6B6B6B">Receives C</text>
+<rect x="210" y="24" width="120" height="250" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+<text x="224" y="50" font-size="14" font-weight="700" fill="#111111">Peer B</text>
+<rect x="222" y="66" width="96" height="58" fill="#111111" stroke="#111111" stroke-width="0.75"/>
+<text x="232" y="90" font-size="13" font-weight="700" fill="#FFFFFF">Listen</text>
+<text x="232" y="110" font-size="11" fill="#CFCFCF">Serves B</text>
+<rect x="222" y="140" width="96" height="52" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="232" y="162" font-size="12" font-weight="700" fill="#111111">Conn. to A</text>
+<text x="232" y="180" font-size="11" fill="#6B6B6B">Receives A</text>
+<rect x="222" y="202" width="96" height="52" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="232" y="224" font-size="12" font-weight="700" fill="#111111">Conn. to C</text>
+<text x="232" y="242" font-size="11" fill="#6B6B6B">Receives C</text>
+<rect x="360" y="24" width="120" height="250" fill="#FFFFFF" stroke="#111111" stroke-width="0.75"/>
+<text x="374" y="50" font-size="14" font-weight="700" fill="#111111">Peer C</text>
+<rect x="372" y="66" width="96" height="58" fill="#111111" stroke="#111111" stroke-width="0.75"/>
+<text x="382" y="90" font-size="13" font-weight="700" fill="#FFFFFF">Listen</text>
+<text x="382" y="110" font-size="11" fill="#CFCFCF">Serves C</text>
+<rect x="372" y="140" width="96" height="52" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="382" y="162" font-size="12" font-weight="700" fill="#111111">Conn. to A</text>
+<text x="382" y="180" font-size="11" fill="#6B6B6B">Receives A</text>
+<rect x="372" y="202" width="96" height="52" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="382" y="224" font-size="12" font-weight="700" fill="#111111">Conn. to B</text>
+<text x="382" y="242" font-size="11" fill="#6B6B6B">Receives B</text>
+<text x="40" y="312" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6B6B6B">Role seen from the Actor</text>
+<rect x="40" y="328" width="16" height="16" fill="#111111"/>
+<text x="66" y="341" font-size="13" font-weight="700" fill="#111111">Own Actor</text>
+<text x="160" y="341" font-size="12" fill="#6B6B6B">Bound to Listen. Authority</text>
+<rect x="40" y="358" width="16" height="16" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="66" y="371" font-size="13" font-weight="700" fill="#111111">Peer Actor</text>
+<text x="160" y="371" font-size="12" fill="#6B6B6B">Bound to Owner connection. SimulatedProxy</text>
+<line x1="40" y1="404" x2="500" y2="404" stroke="#D9D9D9" stroke-width="0.75"/>
+<text x="40" y="430" font-size="13" font-weight="700" fill="#111111">World Net Mode: Standalone</text>
+</svg>

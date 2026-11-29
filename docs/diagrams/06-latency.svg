@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="560" viewBox="0 0 540 560" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Latency in a listen server and in TrueP2P</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#E30613" stroke-width="1.6"/></marker></defs>
+<rect width="540" height="560" fill="#FFFFFF"/>
+
+<circle cx="46" cy="26" r="6" fill="#111111"/>
+<text x="58" y="31" font-size="12" fill="#111111">Host</text>
+<circle cx="106" cy="26" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="1"/>
+<text x="118" y="31" font-size="12" fill="#111111">Client / Peer</text>
+
+<line x1="40" y1="56" x2="500" y2="56" stroke="#111111" stroke-width="3"/>
+<text x="40" y="84" font-size="18" font-weight="700" fill="#111111">Listen Server</text>
+
+<text x="40" y="118" font-size="12" font-weight="700" fill="#111111">To other players</text>
+<circle cx="70" cy="158" r="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<line x1="86" y1="158" x2="234" y2="158" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<circle cx="254" cy="158" r="12" fill="#111111"/>
+<line x1="270" y1="158" x2="418" y2="158" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<circle cx="438" cy="158" r="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<text x="500" y="166" font-size="24" font-weight="700" text-anchor="end" fill="#111111">2</text>
+<text x="500" y="186" font-size="11" text-anchor="end" fill="#6B6B6B">hops</text>
+
+<text x="40" y="222" font-size="12" font-weight="700" fill="#111111">To your own Actor</text>
+<circle cx="70" cy="262" r="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<line x1="86" y1="256" x2="234" y2="256" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="238" y1="268" x2="90" y2="268" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<circle cx="254" cy="262" r="12" fill="#111111"/>
+<text x="500" y="270" font-size="24" font-weight="700" text-anchor="end" fill="#111111">Round trip</text>
+
+<line x1="40" y1="312" x2="500" y2="312" stroke="#111111" stroke-width="3"/>
+<text x="40" y="340" font-size="18" font-weight="700" fill="#111111">TrueP2P</text>
+
+<text x="40" y="374" font-size="12" font-weight="700" fill="#111111">To other players</text>
+<circle cx="70" cy="414" r="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<line x1="86" y1="414" x2="418" y2="414" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<circle cx="438" cy="414" r="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<text x="500" y="422" font-size="24" font-weight="700" text-anchor="end" fill="#E30613">1</text>
+<text x="500" y="442" font-size="11" text-anchor="end" fill="#6B6B6B">hop</text>
+
+<text x="40" y="478" font-size="12" font-weight="700" fill="#111111">To your own Actor</text>
+<circle cx="70" cy="518" r="12" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<text x="96" y="523" font-size="13" fill="#111111">Applied locally</text>
+<text x="500" y="526" font-size="24" font-weight="700" text-anchor="end" fill="#E30613">0</text>
+</svg>

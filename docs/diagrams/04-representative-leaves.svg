@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="428" viewBox="0 0 540 428" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Representative leaves</title>
+<rect width="540" height="428" fill="#FFFFFF"/>
+
+<circle cx="46" cy="26" r="6" fill="#111111"/>
+<text x="58" y="31" font-size="12" fill="#111111">Peer</text>
+<circle cx="110" cy="26" r="6" fill="none" stroke="#6B6B6B" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="122" y="31" font-size="12" fill="#111111">Left peer</text>
+<rect x="206" y="20" width="12" height="12" fill="#111111"/>
+<text x="224" y="31" font-size="12" fill="#111111">Authority</text>
+
+<line x1="40" y1="60" x2="500" y2="60" stroke="#111111" stroke-width="3"/>
+<text x="40" y="88" font-size="18" font-weight="700" fill="#111111">Before Leave</text>
+
+<circle cx="50" cy="126" r="10" fill="#111111"/>
+<text x="70" y="131" font-size="16" font-weight="700" fill="#111111">A</text>
+<text x="88" y="131" font-size="12" font-weight="700" fill="#E30613">Representative</text>
+<g fill="#111111"><rect x="70" y="150" width="12" height="12"/><rect x="70" y="174" width="12" height="12"/><rect x="70" y="198" width="12" height="12"/></g>
+<g font-size="13" fill="#111111"><text x="92" y="161">Character A</text><text x="92" y="185">Actors in Level</text><text x="92" y="209">GameState</text></g>
+
+<circle cx="250" cy="126" r="10" fill="#111111"/>
+<text x="270" y="131" font-size="16" font-weight="700" fill="#111111">B</text>
+<rect x="270" y="150" width="12" height="12" fill="#111111"/>
+<text x="292" y="161" font-size="13" fill="#111111">Character B</text>
+
+<circle cx="390" cy="126" r="10" fill="#111111"/>
+<text x="410" y="131" font-size="16" font-weight="700" fill="#111111">C</text>
+<rect x="410" y="150" width="12" height="12" fill="#111111"/>
+<text x="432" y="161" font-size="13" fill="#111111">Character C</text>
+
+<line x1="40" y1="248" x2="500" y2="248" stroke="#111111" stroke-width="3"/>
+<text x="40" y="276" font-size="18" font-weight="700" fill="#111111">After Leave</text>
+
+<circle cx="50" cy="314" r="10" fill="none" stroke="#6B6B6B" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="70" y="319" font-size="16" font-weight="700" fill="#6B6B6B">A</text>
+<text x="70" y="349" font-size="13" fill="#6B6B6B">Character A removed</text>
+
+<circle cx="250" cy="314" r="10" fill="#111111"/>
+<text x="270" y="319" font-size="16" font-weight="700" fill="#111111">B</text>
+<text x="288" y="319" font-size="12" font-weight="700" fill="#E30613">Representative</text>
+<g fill="#111111"><rect x="270" y="338" width="12" height="12"/></g>
+<g fill="#E30613"><rect x="270" y="362" width="12" height="12"/><rect x="270" y="386" width="12" height="12"/></g>
+<g font-size="13" fill="#111111"><text x="292" y="349">Character B</text><text x="292" y="373">Actors in Level</text><text x="292" y="397">GameState</text></g>
+
+<circle cx="430" cy="314" r="10" fill="#111111"/>
+<text x="450" y="319" font-size="16" font-weight="700" fill="#111111">C</text>
+<rect x="450" y="338" width="12" height="12" fill="#111111"/>
+<text x="472" y="349" font-size="13" fill="#111111">Character</text>
+<text x="472" y="365" font-size="13" fill="#111111">C</text>
+</svg>

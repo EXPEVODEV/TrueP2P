@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0-alpha",
+	"FriendlyName": "TrueP2P Steam",
+	"Description": "Steam connector for TrueP2P. Uses Steam Datagram Relay through the SteamSockets plugin to cross NAT. Disabled by default.",
+	"Category": "Networking",
+	"CreatedBy": "EXPEVODEV",
+	"CreatedByURL": "https://github.com/EXPEVODEV/TrueP2P",
+	"CanContainContent": false,
+	"EnabledByDefault": false,
+	"Modules": [
+		{
+			"Name": "TrueP2PSteam",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64" ]
+		}
+	],
+	"Plugins": [
+		{ "Name": "TrueP2P", "Enabled": true },
+		{ "Name": "OnlineSubsystemSteam", "Enabled": true },
+		{ "Name": "SteamSockets", "Enabled": true },
+		{ "Name": "SteamShared", "Enabled": true }
+	]
+}

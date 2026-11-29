@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="572" viewBox="0 0 540 572" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Network partition</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#E30613" stroke-width="1.6"/></marker><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#111111" stroke-width="1.6"/></marker></defs>
+<rect width="540" height="572" fill="#FFFFFF"/>
+<text x="40" y="36" font-size="12" font-weight="700" fill="#E30613">01</text>
+<text x="68" y="36" font-size="15" font-weight="700" fill="#111111">5 peers split 3 and 2</text>
+<circle cx="60" cy="80" r="14" fill="#111111"/>
+<text x="60" y="85" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+<circle cx="106" cy="80" r="14" fill="#111111"/>
+<text x="106" y="85" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+<circle cx="152" cy="80" r="14" fill="#111111"/>
+<text x="152" y="85" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">C</text>
+<line x1="206" y1="56" x2="206" y2="106" stroke="#E30613" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="240" cy="80" r="14" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="240" y="85" font-size="12" font-weight="700" text-anchor="middle" fill="#E30613">D</text>
+<circle cx="286" cy="80" r="14" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="286" y="85" font-size="12" font-weight="700" text-anchor="middle" fill="#E30613">E</text>
+<text x="46" y="128" font-size="12.5" font-weight="700" fill="#111111">Majority. Stays</text>
+<text x="226" y="128" font-size="12.5" fill="#6B6B6B">Leaves</text>
+<line x1="40" y1="164" x2="500" y2="164" stroke="#D9D9D9" stroke-width="0.75"/>
+<text x="40" y="196" font-size="12" font-weight="700" fill="#E30613">02</text>
+<text x="68" y="196" font-size="15" font-weight="700" fill="#111111">4 peers split 2 and 2</text>
+<circle cx="60" cy="240" r="14" fill="#111111"/>
+<text x="60" y="245" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+<circle cx="106" cy="240" r="14" fill="#111111"/>
+<text x="106" y="245" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+<line x1="160" y1="216" x2="160" y2="266" stroke="#E30613" stroke-width="1.6" stroke-dasharray="4 4"/>
+<circle cx="194" cy="240" r="14" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="194" y="245" font-size="12" font-weight="700" text-anchor="middle" fill="#E30613">C</text>
+<circle cx="240" cy="240" r="14" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="240" y="245" font-size="12" font-weight="700" text-anchor="middle" fill="#E30613">D</text>
+<text x="46" y="288" font-size="12.5" font-weight="700" fill="#111111">Has A. Stays</text>
+<text x="180" y="288" font-size="12.5" fill="#6B6B6B">Leaves</text>
+<text x="40" y="308" font-size="12" fill="#6B6B6B">Side with the oldest member stays</text>
+<line x1="40" y1="334" x2="500" y2="334" stroke="#D9D9D9" stroke-width="0.75"/>
+<text x="40" y="366" font-size="12" font-weight="700" fill="#E30613">03</text>
+<text x="68" y="366" font-size="15" font-weight="700" fill="#111111">One link cut</text>
+<circle cx="60" cy="410" r="14" fill="#111111"/>
+<text x="60" y="415" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">A</text>
+<circle cx="106" cy="410" r="14" fill="#111111"/>
+<text x="106" y="415" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">B</text>
+<circle cx="152" cy="410" r="14" fill="#FFFFFF" stroke="#E30613" stroke-width="1.6"/>
+<text x="152" y="415" font-size="12" font-weight="700" text-anchor="middle" fill="#E30613">C</text>
+<line x1="129" y1="392" x2="129" y2="428" stroke="#E30613" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="190" y="408" font-size="12.5" fill="#111111">Only the B-C link is cut</text>
+<text x="190" y="428" font-size="12.5" fill="#6B6B6B">C, the newer member, leaves</text>
+<line x1="40" y1="472" x2="500" y2="472" stroke="#D9D9D9" stroke-width="0.75"/>
+<text x="40" y="502" font-size="13" font-weight="700" fill="#111111">Baseline: last Member list all confirmed</text>
+<text x="40" y="524" font-size="12" fill="#6B6B6B">Detect after 4 s, collect for 2 s, then decide</text>
+</svg>

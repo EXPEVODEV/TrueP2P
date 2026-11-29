@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="582" viewBox="0 0 540 582" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Join flow</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#E30613" stroke-width="1.6"/></marker><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L8 5L1 9" fill="none" stroke="#111111" stroke-width="1.6"/></marker></defs>
+<rect width="540" height="582" fill="#FFFFFF"/>
+<circle cx="100.0" cy="36" r="12" fill="#111111"/>
+<text x="100.0" y="72" font-size="13" font-weight="700" text-anchor="middle" fill="#111111">Joining peer</text>
+<line x1="100.0" y1="88" x2="100.0" y2="556" stroke="#111111" stroke-width="0.75"/>
+<circle cx="213.33333333333331" cy="36" r="12" fill="#111111"/>
+<text x="213.33333333333331" y="72" font-size="13" font-weight="700" text-anchor="middle" fill="#111111">Entry peer</text>
+<line x1="213.33333333333331" y1="88" x2="213.33333333333331" y2="556" stroke="#111111" stroke-width="0.75"/>
+<circle cx="326.66666666666663" cy="36" r="12" fill="#111111"/>
+<text x="326.66666666666663" y="72" font-size="13" font-weight="700" text-anchor="middle" fill="#111111">Representative</text>
+<line x1="326.66666666666663" y1="88" x2="326.66666666666663" y2="556" stroke="#111111" stroke-width="0.75"/>
+<circle cx="440.0" cy="36" r="12" fill="#111111"/>
+<text x="440.0" y="72" font-size="13" font-weight="700" text-anchor="middle" fill="#111111">Other peers</text>
+<line x1="440.0" y1="88" x2="440.0" y2="556" stroke="#111111" stroke-width="0.75"/>
+<line x1="108.0" y1="136" x2="203.33333333333331" y2="136" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="124" font-size="12" font-weight="700" fill="#E30613">01</text>
+<rect x="60" y="111" width="310" height="19" fill="#FFFFFF"/>
+<text x="64" y="124" font-size="13" fill="#111111">Connect. State Protocol version and mode</text>
+<line x1="221.33333333333331" y1="202" x2="316.66666666666663" y2="202" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="190" font-size="12" font-weight="700" fill="#E30613">02</text>
+<rect x="60" y="177" width="257" height="19" fill="#FFFFFF"/>
+<text x="64" y="190" font-size="13" fill="#111111">Forward request to Representative</text>
+<line x1="318.66666666666663" y1="268" x2="110.0" y2="268" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="256" font-size="12" font-weight="700" fill="#E30613">03</text>
+<rect x="60" y="243" width="234" height="19" fill="#FFFFFF"/>
+<text x="64" y="256" font-size="13" fill="#111111">Return peer ID and Member list</text>
+<line x1="334.66666666666663" y1="334" x2="430.0" y2="334" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="322" font-size="12" font-weight="700" fill="#E30613">04</text>
+<rect x="60" y="309" width="219" height="19" fill="#FFFFFF"/>
+<text x="64" y="322" font-size="13" fill="#111111">Send new Member list version</text>
+<line x1="108.0" y1="400" x2="430.0" y2="400" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="432.0" y1="412" x2="110.0" y2="412" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="388" font-size="12" font-weight="700" fill="#E30613">05</text>
+<rect x="60" y="375" width="151" height="19" fill="#FFFFFF"/>
+<text x="64" y="388" font-size="13" fill="#111111">Connect to everyone</text>
+<line x1="108.0" y1="478" x2="316.66666666666663" y2="478" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="466" font-size="12" font-weight="700" fill="#E30613">06</text>
+<rect x="60" y="453" width="189" height="19" fill="#FFFFFF"/>
+<text x="64" y="466" font-size="13" fill="#111111">Report: connected to all</text>
+<line x1="334.66666666666663" y1="536" x2="430.0" y2="536" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="318.66666666666663" y1="536" x2="110.0" y2="536" stroke="#E30613" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="40" y="524" font-size="12" font-weight="700" fill="#E30613">07</text>
+<rect x="60" y="511" width="181" height="19" fill="#FFFFFF"/>
+<text x="64" y="524" font-size="13" fill="#111111">Broadcast join complete</text>
+</svg>

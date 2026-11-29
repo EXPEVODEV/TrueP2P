@@ -1,0 +1,23 @@
+# Epicのコーディング規約に合わせたフォーマット設定。インデントはタブ、波括弧は次の行に置く。
+---
+Language: Cpp
+BasedOnStyle: LLVM
+UseTab: Always
+TabWidth: 4
+IndentWidth: 4
+ContinuationIndentWidth: 4
+ColumnLimit: 140
+BreakBeforeBraces: Allman
+AccessModifierOffset: -4
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AlwaysBreakTemplateDeclarations: Yes
+NamespaceIndentation: All
+IndentCaseLabels: true
+PointerAlignment: Left
+SortIncludes: false
+SpaceAfterTemplateKeyword: false
+Cpp11BracedListStyle: false
+...

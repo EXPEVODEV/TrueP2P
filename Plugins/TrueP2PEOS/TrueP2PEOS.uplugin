@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0-alpha",
+	"FriendlyName": "TrueP2P EOS",
+	"Description": "EOS connector for TrueP2P. Work in progress: NetDriver skeleton only. Disabled by default.",
+	"Category": "Networking",
+	"CreatedBy": "EXPEVODEV",
+	"CreatedByURL": "https://github.com/EXPEVODEV/TrueP2P",
+	"CanContainContent": false,
+	"EnabledByDefault": false,
+	"Modules": [
+		{
+			"Name": "TrueP2PEOS",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [ "Win64" ]
+		}
+	],
+	"Plugins": [
+		{ "Name": "TrueP2P", "Enabled": true },
+		{ "Name": "SocketSubsystemEOS", "Enabled": true }
+	]
+}

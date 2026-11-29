@@ -1,0 +1,35 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0-alpha",
+	"FriendlyName": "TrueP2P",
+	"Description": "Adds Client to Client to the net modes of Unreal Engine without engine changes.",
+	"Category": "Networking",
+	"CreatedBy": "EXPEVODEV",
+	"CreatedByURL": "https://github.com/EXPEVODEV/TrueP2P",
+	"CanContainContent": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "TrueP2PCore",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "TrueP2P",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "TrueP2PEditor",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "OnlineSubsystemUtils",
+			"Enabled": true
+		}
+	]
+}
